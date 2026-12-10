@@ -1,3 +1,5 @@
 Changelog:
-- Merged November security patch
-- Changes to spoofing
+- Merged December security patch
+- LHDC headphones should route audio now
+- Some fixes to memory management
+- Sync kernel with sm8150 qcom los repo
