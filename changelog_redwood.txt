@@ -18,7 +18,6 @@ Camera
 
 System
 - Many SELinux denial fixes (thermal, camera, Dolby, IMEI, USB, boot animation, fonts)
-- Groundwork for an experimental Linux 6.18 kernel; off by default, not shipped in this build
 
 Kernel
 - Vajra 4.1 (unchanged)
