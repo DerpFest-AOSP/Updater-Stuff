@@ -1,5 +1,32 @@
 DerpFest redwood (POCO X5 Pro 5G / Redmi Note 12 Pro Speed)
 
+# 11 December 2026 Update:
+
+Source Changes:
+
+- DerpFest 17, based on Android 17 (CP2A.260605.016)
+- Android security patch: 1 December 2026
+- Build type: user, Official, signed with private keys
+- DerpFest changes since 13 November: see the DerpFest source (https://github.com/DerpFest-AOSP)
+- The network speed indicator now uses DerpFest's own switch and threshold (replaces ours)
+
+Device Changes:
+
+Touch
+- Fixed the touchscreen not responding after unlocking while the phone is not charging
+
+Camera
+- Master Camera v1.5: front video, 108 MP and slow motion fixed (slow motion needed a 32-bit
+  camera library, now part of the ROM)
+
+System
+- Many SELinux denial fixes (thermal, camera, Dolby, IMEI, USB, boot animation, fonts)
+- Groundwork for an experimental Linux 6.18 kernel; off by default, not shipped in this build
+
+Kernel
+- Vajra 4.1 (Linux 5.4.302) with a fix in the Goodix touch driver: after resume it now resends
+  the charger state when unplugged too (before, it only did so while charging)
+
 # 13 November 2026 Update:
 
 Source Changes:
