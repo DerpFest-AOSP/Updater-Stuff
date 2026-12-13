@@ -1,8 +1,10 @@
-For DerpFest ( renoir )
- |- Sync latest source code && upstream latest Kernel SU
- |- Update display and adreno blobs from CLO
- |- Disable Vulkan UI renderer
- |- Fix tiktok flick
- |- Fix screen recorder && camera recorder
- |- Label more power HAL related denieds
- |- Minor powerhal tweaks
+The first official (beta) release of DerpFest 17, built by siergtc.
+Key features:
+6.12 GKI kernel
+Full LHDC support
+Dolby Atmos support
+HDR and Dolby Vision support
+And more!
+
+*This build was previously available as an unofficial release; the corresponding changelogs have been omitted here. Please refer to: https://xdaforums.com/t/rom-17-community-beta-derpfest-17-for-mi-11-lite-5g-unofficial-renoir.4770876.
+**If you are still running DerpFest 13, you will need to perform a clean flash. If you are already using the unofficial version from the link above, a dirty flash is fine.
