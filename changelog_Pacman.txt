@@ -1,4 +1,13 @@
 Device Changes:
+# December 14th 2026 Update:
+- Update to the December 1st 2026 Android security patch
+- Add AccessCard with a Quick Settings card picker
+- Sync LineageOS changes for MediaTek devices:
+ • Switch from the NothingOS Wi-Fi HAL to the open-source MediaTek Wi-Fi HAL
+ • Build the lbs and netdagent HIDL interfaces from source
+ • Use the common MediaTek SELinux labels for wakeup paths
+- Update DerpFest sources
+
 # October 16th 2026 Update:
 - Sync FanDeMaraiste92's LineageOS changes:
  • Updated proprietary blobs to Pacman-B4.1-260813-0941 / PacmanPro-B4.1-260813-0941
