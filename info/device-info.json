@@ -914,11 +914,11 @@
     },
     {
       "codename": "renoir",
-      "device_name": "Xiaomi MI 11 Lite 5G",
+      "device_name": "Xiaomi Mi 11 Lite 5G",
       "oem": "Xiaomi",
-      "maintainer": "EndCredits (@EndCredits)",
+      "maintainer": "siergtc (ianchb)",
       "support_group": null,
-      "status": "Discontinued"
+      "status": "Active"
     },
     {
       "codename": "rhode",

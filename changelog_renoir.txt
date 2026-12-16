@@ -1,10 +1,16 @@
-The first official (beta) release of DerpFest 17, built by siergtc.
-Key features:
-6.12 GKI kernel
-Full LHDC support
-Dolby Atmos support
-HDR and Dolby Vision support
-And more!
+DerpFest 17 | renoir | 20261216
+------ built by siergtc ------
 
-*This build was previously available as an unofficial release; the corresponding changelogs have been omitted here. Please refer to: https://xdaforums.com/t/rom-17-community-beta-derpfest-17-for-mi-11-lite-5g-unofficial-renoir.4770876.
-**If you are still running DerpFest 13, you will need to perform a clean flash. If you are already using the unofficial version from the link above, a dirty flash is fine.
+Changes:
+
+- [Highlight] Add Bluetooth LE Audio support (including audio sharing, thanks to @varakumar02 for the firmware patching idea);
+- Fix abnormally high standby battery drain caused by Bluetooth HAL crashes;
+- Set ZRAM size to match actual RAM size.
+
+Notes:
+
+- This is a quick bugfix release; YARP is still not built yet; Droidspaces /
+Docker support is not provided for now, and Docker support may not be restored
+in the future.
+
+- KernelSU is not pre-installed; patch the boot image yourself if needed.
