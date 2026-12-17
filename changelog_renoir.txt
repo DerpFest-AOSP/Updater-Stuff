@@ -1,10 +1,11 @@
-DerpFest 17 | renoir | 20261216
+DerpFest 17 | renoir | 20261217
 ------ built by siergtc ------
 
 Changes:
 
 - [Highlight] Add Bluetooth LE Audio support (including audio sharing, thanks to @varakumar02 for the firmware patching idea);
 - Fix abnormally high standby battery drain caused by Bluetooth HAL crashes;
+- Fix 6 GHz Wi-Fi in available regions;
 - Set ZRAM size to match actual RAM size.
 
 Notes:
