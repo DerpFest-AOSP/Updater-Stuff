@@ -1,17 +1,21 @@
-DerpFest 17 | renoir | 20261217
+DerpFest 17 | renoir | 20261219
 ------ built by siergtc ------
-
 Changes:
 
-- [Highlight] Add Bluetooth LE Audio support (including audio sharing, thanks to @varakumar02 for the firmware patching idea);
-- Fix abnormally high standby battery drain caused by Bluetooth HAL crashes;
-- Fix 6 GHz Wi-Fi in available regions;
-- Set ZRAM size to match actual RAM size.
+- Integrate BoostFramework and select some stock optimizations to
+improve overall performance;
+- Fix vibration issue caused by upstream changes;
+- Fix thermal control-related issue;
+- Fix "Hey Google" in some languages;
+- Fix wireless display (Google Cast);
+- Other minor bug fixes;
+- Merge upstream DerpFest changes;
+- Merge Android Common Kernel updates;
+- Merge CodeLinaro kernel changes.
 
 Notes:
 
-- This is a quick bugfix release; YARP is still not built yet; Droidspaces /
-Docker support is not provided for now, and Docker support may not be restored
-in the future.
+- YARP is still not built yet; Droidspaces / Docker support is not provided
+for now, and Docker support may not be restored in the future.
 
 - KernelSU is not pre-installed; patch the boot image yourself if needed.
