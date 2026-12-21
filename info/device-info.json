@@ -129,6 +129,14 @@
       "status": "Discontinued"
     },
     {
+      "codename": "benz",
+      "device_name": "OnePlus Nord CE4",
+      "oem": "OnePlus",
+      "maintainer": "bansubaddie (@Bansuisdead)",
+      "support_group": "https://t.me/oneplus_nordce4",
+      "status": "Active"
+    },
+    {
       "codename": "beyond0lte",
       "device_name": "Samsung Galaxy S10e",
       "oem": "Samsung",
