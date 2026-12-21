@@ -1,0 +1,11 @@
+DerpFest v17 | OFFICIAL
+By ~ @Bansuisdead
+Build Date: 21-12-2026
+Device: OnePlus Nord CE4 [benz]
+
+Device:
+- Initial official release
+- Synced latest DerpFest sources
+- Shipped with Dolby Atmos
+- Included IR Blaster support
+- Configured official OTA updates
