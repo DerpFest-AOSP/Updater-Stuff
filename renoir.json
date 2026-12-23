@@ -1,13 +1,22 @@
 {
   "response": [
     {
-      "datetime": 1797672058,
-      "filename": "DerpFest-v17-20261219-renoir-Official-Stable.zip",
-      "id": "3b54c2b5194cb39f43268f57eb25a249c4a1ed5a1bcdaf34860fde45311dcdd6",
+      "datetime": 1798039832,
+      "filename": "DerpFest-v17-20261223-renoir-Official-Stable.zip",
+      "id": "e1e3842aad117252e8ece06dcb4257d1e501054a95c44f2b5afb3083a1dfd440",
       "romtype": "Official",
-      "size": 3827797746,
-      "url": "https://storage.cgtsoft.com/f/d/22Zc2/DerpFest-v17-20261219-renoir-Official-Stable.zip",
-      "version": "17"
+      "size": 3825013307,
+      "url": "https://storage.cgtsoft.com/f/d/ayqCD/DerpFest-v17-20261223-renoir-Official-Stable.zip",
+      "version": "v17",
+      "incrementals": [
+        {
+          "from": "1798012982",
+          "filename": "DerpFest-v17-20261223-renoir-Official-Stable-incremental-1798012982-1798039832.zip",
+          "id": "bd76039c2fdf2803ac72b02b03ffebc39639281e96a93d629b274f04583c5093",
+          "size": 42979402,
+          "url": "https://storage.cgtsoft.com/f/d/PL2UQ/DerpFest-v17-20261223-renoir-Official-Stable-incremental-1798012982-1798039832.zip"
+        }
+      ]
     }
   ]
 }

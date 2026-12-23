@@ -1,21 +1,26 @@
-DerpFest 17 | renoir | 20261219
+DerpFest 17 | renoir | 20261224
 ------ built by siergtc ------
 Changes:
 
-- Integrate BoostFramework and select some stock optimizations to
-improve overall performance;
-- Fix vibration issue caused by upstream changes;
-- Fix thermal control-related issue;
-- Fix "Hey Google" in some languages;
-- Fix wireless display (Google Cast);
-- Other minor bug fixes;
-- Merge upstream DerpFest changes;
-- Merge Android Common Kernel updates;
-- Merge CodeLinaro kernel changes.
+- [Highlight] Bring back some advanced settings from XiaomiParts and port the
+new Xiaomi audio effects;
+- [Highlight] Optimize floating window and sidebar experience (experimental,
+not in upstream DerpFest);
+- Support hardware ADSP offload for LHDC V3/V4 and LHDC V5 to improve
+compatibility;
+- Announce incremental OTA support from the next build, greatly reducing
+download size and install time (experimental, not in upstream DerpFest).
 
 Notes:
 
 - YARP is still not built yet; Droidspaces / Docker support is not provided
 for now, and Docker support may not be restored in the future.
 
-- KernelSU is not pre-installed; patch the boot image yourself if needed.
+- Before installing an incremental update, restore the ROM's image first if
+KernelSU or similar is installed; otherwise the update will fail. Full updates
+are unaffected.
+
+- Incremental update packages are only provided from the latest official
+release to the new release. When the next release is published, users still on
+the previous release can only update via the full package. Sometimes only a
+full update may be available, with no incremental update.
