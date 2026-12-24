@@ -5,6 +5,73 @@ Device: Xiaomi Redmi Note 10 Pro (sweet)
 Device maintainer: stahed
 
 ====================
+     24-12-2026
+====================
+
+Highlights & Device Specific Changes
+Build date: 2026-11-15
+Build type: Official
+Build variants: GApps
+Device: Xiaomi Redmi Note 10 Pro (sweet)
+Android version: DerpFest Android 17
+Filesystem: EXT4
+Kernel: Spiteful Kernel
+
+DerpFest Android 17 Version 17.0
+
+🔊 **Audio & ViPER4Android FX**
+- Added ViPER4Android FX support.
+- Updated ViPER4Android FX to a newer version.
+- Moved `audio_effects.conf` to the device tree.
+- Updated audio effects configuration for ViPER4Android FX.
+
+📷 **Camera & Multimedia**
+- Included camera configuration when available.
+- Added jemalloc support to fix MIUI Camera compatibility.
+- Fixed Leica Camera portrait mode.
+
+📱 **Device Features**
+- Dropped wakeup labels duplicated by Qualcomm (QCOM) sepolicy.
+- Migrated to the Xiaomi AIDL Face Unlock HAL.
+- Updated SM6150 common device components.
+
+🎨 **Apps & User Interface**
+- Integrated the KawaseDarkmoon blur algorithm.
+
+📦 **Build Information**
+- Based on DerpFest Android 17.
+- Official GApps build.
+- Privately signed build.
+- OTA update support.
+- Strong Integrity compatibility through default build spoofing.
+- EXT4 filesystem.
+
+⚠️ **Installation & Important Notes**
+- A clean installation is required only when coming from a different ROM.
+- Dirty flash updates are supported when updating from a compatible previous build.
+- OTA updates are supported.
+- No clean installation is required for normal OTA updates.
+
+📱 **Overall**
+This release brings improvements to the SM6150 common device tree, including Qualcomm sepolicy cleanup, MIUI Camera compatibility fixes, updated camera configuration, ViPER4Android FX support and the KawaseDarkmoon blur algorithm. It also includes the Xiaomi AIDL Face Unlock HAL and a fix for Leica Camera portrait mode.
+
+The build is privately signed and includes default build spoofing for Strong Integrity compatibility. OTA updates are supported, allowing users to receive future updates without requiring a clean installation.
+
+**Credits**
+- DerpFest Team
+- 6150-lab
+- Xiaomi SM6150 common contributors
+- Redmi Note 10 Pro device tree contributors
+- All contributors to the included camera and audio components.
+
+🌐 **Source Changelog**
+For the latest ROM-wide changes, Android platform improvements and upstream features, see the official DerpFest changelog:
+
+https://derpfest.org/changelog
+
+#StayDerped 🦉
+
+====================
      15-11-2026
 ====================
 
