@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "datetime": 1781137299,
-      "filename": "DerpFest-v16.2-20260610-nio-Official-Stable.zip",
-      "id": "9f237d7fa468cb3e5602af0dd01d1474f02575e82ad3c151bbaf9c8c8a390c6b",
+      "datetime": 1797960903,
+      "filename": "DerpFest-v17-20261222-nio-Official-Stable.zip",
+      "id": "1b9d66aea3dc9cef055c66df48accf978cb62a4725df6f109edfb0b151d557bb",
       "romtype": "Official",
-      "size": 2204547850,
-      "url": "https://sourceforge.net/projects/derpfest/files/nio/DerpFest-v16.2-20260610-nio-Official-Stable.zip/download",
-      "version": "v16.2"
+      "size": 2438756243,
+      "url": "https://sourceforge.net/projects/derpfest/files/nio/DerpFest-v17-20261222-nio-Official-Stable.zip/download",
+      "version": "v17"
     }
   ]
 }

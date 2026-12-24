@@ -11,3 +11,7 @@ Device Changes:
 - Updates and minor fixes in device tree
 - Update Kernel to 4.19.325 w/ latest kernel modules
 - Sync latest ROM changes, and Update to April 2026 Security Patch
+
+# December 23th 2026 Update: 
+- Sync latest ROM changes, and Update to December 2026 Security Patch
+- happy holidays :)
